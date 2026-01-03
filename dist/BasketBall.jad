@@ -1,0 +1,8 @@
+MIDlet-1: BasketBall, , basketball.Midlet 
+MIDlet-Name: BasketBall 
+MIDlet-Vendor: Vendor 
+MIDlet-Version: 1.0.0 
+MicroEdition-Configuration: CLDC-1.1 
+MicroEdition-Profile: MIDP-2.0 
+MIDlet-Jar-Size: 3683 
+MIDlet-Jar-URL: BasketBall.jar 

@@ -1,0 +1,29 @@
+{
+  // Source path configuration
+  "java.project.sourcePaths": ["src"],
+  "java.project.outputPath": "build/compiled",
+  
+  // File associations for J2ME project files
+  "files.associations": {
+    "*.jad": "java-properties",
+    "manifest.mf": "java-properties",
+    "build.xml": "xml"
+  },
+  
+  // Exclude build directories from file explorer
+  "files.exclude": {
+    "**/build/**": true,
+    "**/dist/**": true,
+    "**/nbproject/private/**": true
+  },
+  
+  // Search exclude patterns
+  "search.exclude": {
+    "**/build/**": true,
+    "**/dist/**": true,
+    "**/nbproject/private/**": true
+  },
+  
+  // Terminal configuration for running ant commands
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}

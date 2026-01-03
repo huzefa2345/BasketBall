@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Debug J2ME Application",
+            "request": "launch",
+            "mainClass": "basketball.Midlet",
+            "projectName": "BasketBall",
+            "classPaths": ["build/compiled"],
+            "sourcePaths": ["src"]
+        },
+        {
+            "name": "J2ME Build and Run in Emulator",
+            "type": "node",
+            "request": "launch",
+            "program": "C:\\Java_ME_platform_SDK_3.3\\bin\\emulator.exe",
+            "args": ["-Xdescriptor:${workspaceFolder}\\dist\\BasketBall.jad"],
+            "console": "externalTerminal",
+            "preLaunchTask": "J2ME Build"
+        }
+    ]
+}
